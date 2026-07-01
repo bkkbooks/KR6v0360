@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR6v0360/v1
+canonical_location: https://kanripo.org/bkk/KR6v0360/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 椎擊三要訣勝法解
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0061.xml
+    old_id: B10n0061
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0360_000.yaml, hash: 'sha256:7de345f1c344ce7fadedab7af74a75aec284493b7c0d21c5a03dbbe753ddb085'}
+  - {seq: 1, filename: KR6v0360_001.yaml, hash: 'sha256:df2bfaba8e8dd0c0ddecf9c38c09786ee86b454b6a0858a4783663787005b07a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0360_001.markers.yaml, hash: 'sha256:a0c8af364d2772cdd4e2fa4ed5c5992ffcdbf31cfb9b0b4529b9a5eba5c01a4e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0360_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 4539
+  label: 椎擊三要訣勝法解
+  type: juan
+  level: 1
+hash: sha256:84012b50fd8ebe4af57e12b6997b30299f31fa95c93d79a0b90a03dc6f487d25
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: B

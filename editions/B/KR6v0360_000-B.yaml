@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0360/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 椎擊三要訣勝法解
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0061.xml
+    old_id: B10n0061
+hash: sha256:7de345f1c344ce7fadedab7af74a75aec284493b7c0d21c5a03dbbe753ddb085

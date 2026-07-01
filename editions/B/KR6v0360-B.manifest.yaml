@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0360/B/v1
+canonical_location: https://kanripo.org/bkk/KR6v0360/B/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 椎擊三要訣勝法解
+  identifiers:
+    krp: KR6v0360
+    cbeta: B10n0061
+    cbeta_old_id: B10n0061
+    authorityid: CA0006145
+    json_key: B0061
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0061.xml
+    old_id: B10n0061
+  edition:
+    short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0360_000-B.yaml, hash: 'sha256:7de345f1c344ce7fadedab7af74a75aec284493b7c0d21c5a03dbbe753ddb085'}
+  - {seq: 1, filename: KR6v0360_001-B.yaml, hash: 'sha256:bf5a99d919cc5bfb73ef53c897f3b73f494fab96a146ccd93a4d4d733eb0c834'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0360_000-B.markers.yaml, hash: 'sha256:739658ffc5d5acfe990fd35335bf17e2e27afe4d97fab34644f03b97af43b18b'}
+  - {seq: 1, role: markers, filename: assets/KR6v0360_001-B.markers.yaml, hash: 'sha256:59482e527edf506f5e5cc7897661892df9bfe061d0b3fd9d7674a4556baab4b4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0360_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 4539
+  label: 椎擊三要訣勝法解
+  type: juan
+  level: 1
+hash: sha256:099bc9f4c7fcca24b1f58e37d36c24ee2509c9437423f58180598bd6a06427cd
