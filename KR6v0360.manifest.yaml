@@ -14,9 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6v0360_000.yaml, hash: 'sha256:7de345f1c344ce7fadedab7af74a75aec284493b7c0d21c5a03dbbe753ddb085'}
-  - {seq: 1, filename: KR6v0360_001.yaml, hash: 'sha256:df2bfaba8e8dd0c0ddecf9c38c09786ee86b454b6a0858a4783663787005b07a'}
+  - {seq: 1, filename: KR6v0360_001.yaml, hash: 'sha256:bf5a99d919cc5bfb73ef53c897f3b73f494fab96a146ccd93a4d4d733eb0c834'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0360_001.markers.yaml, hash: 'sha256:a0c8af364d2772cdd4e2fa4ed5c5992ffcdbf31cfb9b0b4529b9a5eba5c01a4e'}
+  - {seq: 0, role: markers, filename: assets/KR6v0360_000.markers.yaml, hash: 'sha256:df11f071a672279e3011da9e99d54af9e0292b6075dbc764a8fe9ea1e7fc8dce'}
+  - {seq: 1, role: markers, filename: assets/KR6v0360_001.markers.yaml, hash: 'sha256:6f7b293165c2b2ebff1812a13c11e154d45d66dc2c836cef73a686b2a834bfd6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -28,9 +29,6 @@ table_of_contents:
   label: 椎擊三要訣勝法解
   type: juan
   level: 1
-hash: sha256:84012b50fd8ebe4af57e12b6997b30299f31fa95c93d79a0b90a03dc6f487d25
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a2eff8026068b760c43a163001973a34158ea5289007d8dd84a2aece6579b870
 editions:
 - short: B
